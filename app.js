@@ -35,7 +35,7 @@ function sortearAmigo(){
     limparCampoLista(listaAtualizada);
 
     let amigoSorteado = listaAtualizada [numeroSorteado];
-    let resultadoNome = document.querySelector ('#resultado');
+    let resultadoNome = document.getElementById ('resultado');
     resultadoNome.textContent = `O amigo secreto sorteado é: ${amigoSorteado}`;
     
     limparCampoLista();
@@ -48,7 +48,7 @@ function limparCampoLista() {
 }
 
 function limparResultado(){
-    input = document.querySelector ('#resultado');
+    input = document.getElementById ('resultado');
     input.innerHTML = '';
 }  
 
